@@ -398,9 +398,9 @@ B.Tech — Computer Science & Engineering (Artificial Intelligence)
 
 Interested in Data Engineering, Business Intelligence, and AI Engineering.
 
-GitHub: [Your GitHub Profile](https://github.com/Ankitji001)
+GitHub: [My GitHub Profile](https://github.com/Ankitji001)
 
-LinkedIn: [Your LinkedIn Profile](www.linkedin.com/in/ankit-kumar-b61937299)
+LinkedIn: [My LinkedIn Profile](www.linkedin.com/in/ankit-kumar-b61937299)
 
 ## Dataset Attribution & License
 
